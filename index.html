@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>O que vai mudar nos preços em 2027 | Renascença</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Zalando+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--green:#145b36;--green2:#0e482b;--yellow:#f6d84a;--ink:#171717;--muted:#5f6670;--line:#d9dee7;--soft:#f5f7fa;--blue:#0876df;--body:"Figtree",Arial,sans-serif;--display:"Zalando Sans",Arial,sans-serif}
+*{box-sizing:border-box}html,body{margin:0;background:#fff;color:var(--ink);font-family:var(--body);line-height:1.5}
+#app{max-width:860px;margin:0 auto;padding:28px 22px 48px}
+h1,h2,h3{font-family:var(--display);letter-spacing:-.025em;line-height:1.15}
+h1{font-size:clamp(29px,4.2vw,40px);text-align:center;margin:0 auto 13px;max-width:760px}
+.intro{font-size:16px;color:#454b54;text-align:center;max-width:68ch;margin:0 auto 24px}
+.progress-wrap{margin:0 0 18px}.progress-meta{display:flex;justify-content:space-between;font:700 12px Arial;color:#59616c;margin-bottom:8px}.progress{height:5px;background:#e9edf1;border-radius:8px;overflow:hidden}.progress>span{display:block;height:100%;width:20%;background:var(--green);transition:width .2s}
+.panel{border:0;padding:0;min-height:0}.question-card{border-top:2px solid #20242a;border-bottom:1px solid var(--line);padding:20px 0 22px;margin-bottom:18px}.question-card.completed{border-top-color:#aeb8c2}.question-card.completed .step-kicker{color:#68717c}.question-card .callout{margin-top:14px}
+.step-kicker{font:700 11px Arial;letter-spacing:.07em;color:var(--green);text-transform:uppercase;margin-bottom:8px}
+h2{font-size:25px;margin:0 0 7px}.help{font-size:14px;color:var(--muted);margin:0 0 20px}
+.field-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.field{background:#fff;border:1px solid #e3ded2;border-radius:11px;padding:12px 13px 11px;min-width:0}.field.full{grid-column:1/-1}
+label{display:block;font:700 13px Arial;color:#252a31;margin-bottom:7px}
+input,select{width:100%;height:44px;padding:0 11px;border:1px solid #d6dce4;border-radius:8px;background:#f7f6f2;color:#171717;font:15px Arial}
+input:focus,select:focus,button:focus-visible{outline:2px solid rgba(8,118,223,.3);outline-offset:2px;border-color:var(--blue)}
+.hint{font:12px/1.45 Arial;color:#68717c;margin:7px 0 0}
+.choice{display:grid;grid-template-columns:1fr 1fr;gap:8px}.choice label{display:flex;gap:9px;align-items:center;border:1px solid #dfe3e9;border-radius:9px;padding:11px;font:600 13px Arial;margin:0;cursor:pointer}.choice input{width:16px;height:16px;margin:0;accent-color:var(--green)}
+.hidden{display:none!important}.callout{background:#f5f7fa;border-left:3px solid var(--blue);padding:11px 13px;font:13px/1.5 Arial;color:#303943;margin-top:14px}
+.nav{display:flex;justify-content:space-between;gap:12px;margin-top:20px}.btn{border:0;border-radius:7px;padding:12px 19px;font:700 14px Arial;cursor:pointer}.primary{background:var(--green);color:white}.primary:hover{background:var(--green2)}.secondary{background:#eef1f4;color:#252a31}.btn:disabled{opacity:.35;cursor:not-allowed}
+.error{color:#a32d20;font:12px Arial;margin-top:8px;min-height:16px}
+.results{display:none}.results.show{display:block}.result-hero{background:#f5f7fa;border-top:3px solid var(--green);padding:20px;margin:18px 0}.eyebrow{font:700 11px Arial;letter-spacing:.06em;text-transform:uppercase;color:#59616c}.big{font:800 clamp(34px,6vw,48px) var(--display);color:var(--green);line-height:1.15;margin:5px 0}.sub{font:13px Arial;color:#59616c}.result-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:14px 0 22px}.stat{border:1px solid var(--line);padding:13px}.stat span{display:block;font:12px Arial;color:var(--muted)}.stat strong{display:block;font:700 20px var(--display);margin-top:4px}
+.breakdown{width:100%;border-collapse:collapse;font:13px Arial;margin:12px 0}.breakdown th,.breakdown td{padding:11px 9px;border-bottom:1px solid var(--line);text-align:left}.breakdown th{font-size:11px;text-transform:uppercase;color:#59616c;background:#f5f7fa}.breakdown td:last-child,.breakdown th:last-child{text-align:right;font-weight:700;font-variant-numeric:tabular-nums}.barrow{display:grid;grid-template-columns:125px 1fr 75px;align-items:center;gap:9px;margin:10px 0;font:12px Arial}.barbg{height:9px;background:#edf0f3;border-radius:10px;overflow:hidden}.bar{height:100%;background:var(--green);border-radius:10px}.barvalue{text-align:right;font-weight:700}
+.note{font:12px/1.6 Arial;color:#59616c;border-top:1px solid var(--line);padding-top:15px;margin-top:24px}.note a{color:var(--blue);font-weight:700}
+@media(max-width:600px){#app{padding:22px 16px 36px}.field-grid{grid-template-columns:1fr}.field.full{grid-column:auto}.choice{grid-template-columns:1fr 1fr}.result-stats{grid-template-columns:1fr 1fr}.barrow{grid-template-columns:95px 1fr 65px}.panel{min-height:0}}
+@media(max-width:380px){.choice{grid-template-columns:1fr}.result-stats{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<main id="app">
+<h1>O que vai mudar nos preços em 2027</h1>
+<p class="intro">Eletricidade, gás, telecomunicações, renda e transportes vão sofrer atualizações. Responda a algumas perguntas e estime o impacto dos aumentos no seu orçamento.</p>
+
+<div id="wizard">
+ <div class="progress-wrap"><div class="progress-meta"><span id="stepLabel">PASSO 1 DE 6</span><span id="stepName">Eletricidade</span></div><div class="progress"><span id="progressBar"></span></div></div>
+ <section class="panel" id="stepPanel" aria-live="polite"></section>
+ <div class="nav"><button class="btn secondary" id="backBtn" type="button" disabled>Anterior</button><button class="btn primary" id="nextBtn" type="button">Seguinte</button></div>
+ <div class="error" id="error" aria-live="polite"></div>
+</div>
+
+<section class="results" id="results" aria-live="polite">
+ <div class="eyebrow">Resultado da simulação</div><h2>Este poderá ser o impacto dos aumentos no seu orçamento</h2>
+ <div class="result-hero"><div class="eyebrow">Aumento mensal estimado</div><div class="big" id="monthlyTotal">0,00 €</div><div class="sub" id="yearTotal">0,00 € ao longo de 12 meses</div></div>
+ <div class="result-stats"><div class="stat"><span>Despesa mensal atual</span><strong id="currentTotal">—</strong></div><div class="stat"><span>Despesa mensal estimada em 2027</span><strong id="newTotal">—</strong></div><div class="stat"><span>Aumento anual estimado</span><strong id="annualTotal">—</strong></div></div>
+ <h2 style="font-size:20px">De onde vem o aumento?</h2><div id="bars"></div>
+ <div style="overflow-x:auto"><table class="breakdown"><thead><tr><th>Despesa</th><th>Valor atual</th><th>Aumento mensal</th></tr></thead><tbody id="rows"></tbody></table></div>
+ <div class="callout" id="method"></div>
+ <div class="nav"><button class="btn secondary" id="editBtn" type="button">Alterar respostas</button><button class="btn primary" id="restartBtn" type="button">Começar de novo</button></div>
+</section>
+<p class="note"><strong>Nota:</strong> Os dados introduzidos e os resultados apresentados ficam só neste navegador. Recurso a inteligência artificial no apoio à produção. Enfoque, revisão e decisão final realizada por um jornalista.</p>
+</main>
+<script>
+const eur=n=>Number(n||0).toLocaleString('pt-PT',{style:'currency',currency:'EUR'});
+const num=v=>Math.max(0,Number(v)||0);
+let step=0;
+const data={
+ electricityProvider:'EDP Comercial',electricity:65,electricityCustom:0,
+ gasProvider:'EDP Comercial',gas:35,gasCustom:0,
+ telecomProvider:'MEO',telecomType:'mobile',telecom:45,telecomExempt:false,telecomCustom:0,
+ rentOn:false,rent:800,mortgageOn:false,
+ transportSelected:[],transportSpend:{passes:0,occasional:0,cp:0,tolls:0,other:0},
+ waterCity:'none',waterBill:0,waterWaste:false
+};
+const steps=['Eletricidade','Gás natural','Telecomunicações','Habitação','Transportes','Água e resíduos'];
+const panel=document.getElementById('stepPanel');
+function field(label,id,value,type='number',hint='',extra=''){return `<div class="field ${extra}"><label for="${id}">${label}</label><input id="${id}" type="${type}" value="${value}" ${type==='number'?'min="0" step="0.01"':''}>${hint?`<p class="hint">${hint}</p>`:''}</div>`}
+function selectField(label,id,options,value,extra=''){return `<div class="field ${extra}"><label for="${id}">${label}</label><select id="${id}">${options.map(([v,t])=>`<option value="${v}" ${v===value?'selected':''}>${t}</option>`).join('')}</select></div>`}
+function checkField(label,id,checked,hint=''){return `<div class="field full"><label style="display:flex;align-items:center;gap:9px;margin:0"><input id="${id}" type="checkbox" style="width:17px;height:17px" ${checked?'checked':''}>${label}</label>${hint?`<p class="hint">${hint}</p>`:''}</div>`}
+function transportOptions(){
+ const opts=[['passes','Passe mensal Navegante / Andante'],['occasional','Bilhetes ocasionais de transportes públicos'],['cp','Comboio CP (serviços nacionais)'],['tolls','Portagens de autoestrada'],['other','Outro transporte / estimativa própria']];
+ return `<div class="field full"><label>Que tipos de transporte utiliza? Pode escolher mais do que um.</label><div class="choice">${opts.map(([v,t])=>`<label><input type="checkbox" class="transport-check" value="${v}" ${data.transportSelected.includes(v)?'checked':''}>${t}</label>`).join('')}</div><p class="hint">Selecione todas as opções que se aplicam. Depois indique a despesa mensal de cada uma.</p></div>`+
+ opts.filter(([v])=>data.transportSelected.includes(v)).map(([v,t])=>field(`${t} — despesa mensal (€)`,`transport_${v}`,data.transportSpend[v]||0,'number','Indique quanto gasta, em média, por mês.')).join('');
+}
+function contentFor(i){
+ if(i===0)return `<div class="step-kicker">Energia · 1/2</div><h2>Quanto paga de eletricidade?</h2><p class="help">Indique o fornecedor e a despesa média mensal da sua fatura.</p><div class="field-grid">${selectField('Fornecedor','electricityProvider',[['regulated','Mercado regulado'],['EDP Comercial','EDP Comercial'],['Galp','Galp'],['Iberdrola','Iberdrola'],['Repsol','Repsol'],['other','Outro fornecedor']],data.electricityProvider==='Mercado regulado'?'regulated':data.electricityProvider==='Outro'?'other':data.electricityProvider)}${field('Fatura média mensal (€)','electricity',data.electricity,'number','Use a média dos últimos meses.')}${data.electricityProvider==='other'?field('Aumento previsto pelo fornecedor (%)','electricityCustom',data.electricityCustom,'number','Se não recebeu uma comunicação de aumento, deixe 0.'):''}</div><div class="callout">O cálculo aplica +1,9% no mercado regulado, +4% na EDP e uma estimativa fixa de +4,40 €/mês na Galp. Iberdrola e Repsol mantêm os preços.</div>`;
+ if(i===1)return `<div class="step-kicker">Energia · 2/2</div><h2>Quanto paga de gás natural?</h2><p class="help">Se não tem gás natural, deixe a despesa a zero.</p><div class="field-grid">${selectField('Fornecedor','gasProvider',[['regulated','Mercado regulado'],['EDP Comercial','EDP Comercial'],['Galp','Galp'],['Iberdrola','Iberdrola'],['Repsol','Repsol'],['other','Outro fornecedor']],data.gasProvider==='Mercado regulado'?'regulated':data.gasProvider==='Outro'?'other':data.gasProvider)}${field('Fatura média mensal (€)','gas',data.gas,'number','Despesa média mensal.')}${data.gasProvider==='other'?field('Aumento previsto pelo fornecedor (%)','gasCustom',data.gasCustom,'number','Se não recebeu uma comunicação de aumento, deixe 0.'):''}</div><div class="callout">O cálculo aplica cerca de +2% no mercado regulado, +1,90 €/mês na EDP e +2,90 €/mês na Galp. Iberdrola e Repsol mantêm os preços.</div>`;
+ if(i===2)return `<div class="step-kicker">Comunicações</div><h2>Quanto paga de telecomunicações?</h2><p class="help">Escolha o operador e indique a mensalidade atual do serviço abrangido.</p><div class="field-grid">${selectField('Operador','telecomProvider',[['MEO','MEO'],['NOS','NOS'],['Vodafone','Vodafone'],['DIGI','DIGI'],['other','Outro operador']],data.telecomProvider)}${field('Mensalidade atual (€)','telecom',data.telecom,'number','Indique o valor mensal do serviço.')}${data.telecomProvider==='MEO'?selectField('Tipo de serviço','telecomType',[['mobile','Tarifário móvel pós-pago (+0,50 €)'],['fixed','Pacote/serviço fixo (inflação estimada)'],['other','Outro serviço MEO']],data.telecomType):''}${data.telecomProvider==='Vodafone'?checkField('O contrato/renovação está abrangido por uma exceção anunciada pela Vodafone?','telecomExempt',data.telecomExempt,'Inclui, entre outros, pré-pagos e certos contratos ou renovações posteriores às datas indicadas pela operadora.'):''}${data.telecomProvider==='other'?field('Aumento previsto pelo operador (%)','telecomCustom',data.telecomCustom,'number','Introduza a percentagem comunicada pelo operador.') :''}</div><div class="callout">Para Vodafone e NOS é usada uma referência máxima/estimativa de 3%, não uma subida garantida. Na MEO, o aumento depende do tipo de serviço. A DIGI mantém os preços.</div>`;
+ if(i===3)return `<div class="step-kicker">Habitação</div><h2>Paga renda de casa?</h2><p class="help">A atualização de rendas pode chegar a 2,56% em 2027. Só se aplica quando estão reunidas as condições legais e o senhorio comunica a atualização.</p><div class="field-grid">${selectField('Situação da habitação','rentOn',[['no','Casa própria ou não arrendada'],['yes','Casa arrendada']],data.rentOn?'yes':'no')}${data.rentOn?field('Renda mensal atual (€)','rent',data.rent,'number','Valor antes de eventual atualização.'):selectField('Tem crédito à habitação?','mortgageOn',[['no','Não'],['yes','Sim']],data.mortgageOn?'yes':'no')}</div>${data.mortgageOn&&!data.rentOn?'<div class="callout"><strong>Crédito à habitação:</strong> O BCE reúne-se a 3 e 4 de fevereiro e a 17 e 18 de março de 2027. Alguns analistas antecipam uma possível nova subida das taxas diretoras em março. Uma decisão desse tipo poderá influenciar a Euribor e, consequentemente, as prestações dos créditos com taxa variável ou período variável em taxa mista.</div>':''}<div class="callout">Se a casa não é arrendada, esta categoria não acrescenta qualquer aumento à simulação. O crédito à habitação não é incluído no cálculo.</div>`;
+ if(i===4)return `<div class="step-kicker">Deslocações</div><h2>Como se desloca habitualmente?</h2><p class="help">Pode selecionar vários meios de transporte. O simulador calcula o impacto de cada despesa separadamente.</p><div class="field-grid">${transportOptions()}</div><div class="callout">Passes Navegante e Andante mantêm os preços. Bilhetes ocasionais têm uma atualização de referência de 2,66%; CP sobe em média 2,64%; portagens sobem em média 3,83%.</div>`;
+ return `<div class="step-kicker">Água e resíduos</div><h2>Quanto paga de água e resíduos?</h2><p class="help">As atualizações dependem do município. Nesta versão, os cálculos específicos estão disponíveis para Lisboa e Porto.</p><div class="field-grid">${selectField('Município','waterCity',[['none','Não incluir / outro município'],['Lisboa','Lisboa'],['Porto','Porto']],data.waterCity)}${data.waterCity!=='none'?field('Fatura mensal atual de água e saneamento (€)','waterBill',data.waterBill,'number','Para Lisboa, indique também se pretende incluir a tarifa de resíduos.'):''}${data.waterCity==='Lisboa'?checkField('Incluir aumento da tarifa de resíduos urbanos (+1,30 €/mês)','waterWaste',data.waterWaste):''}</div><div class="callout">No Porto, a atualização de 3,4% incide nas tarifas de água e saneamento. Em Lisboa, o aumento quantificado apresentado é de 1,30 €/mês na tarifa de resíduos para o consumo de referência indicado.</div>`;
+}
+function renderStep(){
+ document.getElementById('stepLabel').textContent=`${step+1} DE 6 ETAPAS`;document.getElementById('stepName').textContent=steps[step];document.getElementById('progressBar').style.width=`${(step+1)/6*100}%`;
+ panel.innerHTML=Array.from({length:step+1},(_,i)=>`<section class="question-card ${i<step?'completed':''}" data-step="${i}">${contentFor(i)}</section>`).join('');
+ panel.querySelectorAll('input,select').forEach(el=>{
+  const update=()=>{if(el.classList.contains('transport-check')){const v=el.value;data.transportSelected=el.checked?[...new Set([...data.transportSelected,v])]:data.transportSelected.filter(x=>x!==v);renderStep();return;}data[el.id]=el.type==='checkbox'?el.checked:el.type==='number'?num(el.value):el.value;if(['electricityProvider','gasProvider','telecomProvider','rentOn','mortgageOn','waterCity','telecomType'].includes(el.id))renderStep();};
+  el.addEventListener('change',update);
+  el.addEventListener('input',()=>{if(el.type==='number')data[el.id]=num(el.value);});
+ });
+ panel.querySelectorAll('[id^="transport_"]').forEach(el=>el.addEventListener('input',()=>{data.transportSpend[el.id.replace('transport_','')]=num(el.value)}));
+ document.getElementById('backBtn').disabled=step===0;document.getElementById('nextBtn').textContent=step===5?'Ver resultado':'Seguinte';document.getElementById('error').textContent='';
+}
+function calculate(){
+ let items=[];
+ const add=(name,current,delta,detail='')=>{current=num(current);delta=Math.max(0,delta);if(current>0||delta>0)items.push({name,current,delta,detail});};
+ const ep=data.electricityProvider;let ed=0;
+ if(ep==='regulated')ed=num(data.electricity)*.019;else if(ep==='EDP Comercial')ed=num(data.electricity)*.04;else if(ep==='Galp')ed=4.4;else if(ep==='other')ed=num(data.electricity)*num(data.electricityCustom)/100;
+ add('Eletricidade',data.electricity,ed);
+ const gp=data.gasProvider;let gd=0;
+ if(gp==='regulated')gd=num(data.gas)*.02;else if(gp==='EDP Comercial')gd=1.90;else if(gp==='Galp')gd=2.90;else if(gp==='other')gd=num(data.gas)*num(data.gasCustom)/100;
+ add('Gás natural',data.gas,gd);
+ let td=0,tdetail='';
+ if(data.telecomProvider==='MEO'){if(data.telecomType==='mobile'){td=.5;tdetail='Aumento fixo de 0,50 € para tarifários móveis pós-pagos abrangidos.'}else{td=num(data.telecom)*.03;tdetail='Estimativa de 3%; a atualização efetiva depende do serviço e do IPC publicado.'}}
+ else if(data.telecomProvider==='NOS'){td=num(data.telecom)*.03;tdetail='Estimativa de 3%, alinhada com a inflação prevista; confirmar condições.'}
+ else if(data.telecomProvider==='Vodafone'){td=data.telecomExempt?0:num(data.telecom)*.03;tdetail=data.telecomExempt?'Foi indicada uma exceção contratual.':'Teto estimado de 3%; a atualização depende do contrato.'}
+ else if(data.telecomProvider==='other')td=num(data.telecom)*num(data.telecomCustom)/100;
+ add('Telecomunicações',data.telecom,td,tdetail);
+ if(data.rentOn)add('Renda',data.rent,num(data.rent)*.0256,'Coeficiente máximo de atualização de 2,56%; não é automático.');
+ const transportLabels={passes:'Passe Navegante / Andante',occasional:'Bilhetes ocasionais',cp:'Comboio CP',tolls:'Portagens',other:'Outro transporte'};
+ const transportRates={passes:0,occasional:.0266,cp:.0264,tolls:.0383,other:.0266};
+ const transportDetails={passes:'Passes Navegante e Andante sem atualização.',occasional:'Aplicada a taxa de atualização tarifária de referência de 2,66%.',cp:'Aumento médio de 2,64%; o valor varia por percurso e serviço.',tolls:'Atualização média de portagens de 3,83%.',other:'Aplicada a taxa de referência de 2,66%; estimativa genérica.'};
+ data.transportSelected.forEach(k=>add(transportLabels[k],data.transportSpend[k]||0,(data.transportSpend[k]||0)*transportRates[k],transportDetails[k]));
+ let wd=0,wcurrent=num(data.waterBill),wdetail='';
+ if(data.waterCity==='Lisboa'&&data.waterWaste){wd=1.30;wdetail='Aumento indicado para resíduos urbanos no consumo de referência de 10 m³/mês.'}
+ if(data.waterCity==='Porto'){wd=wcurrent*.034;wdetail='Estimativa de 3,4% aplicada à fatura indicada; na realidade, a atualização incide nas tarifas de água e saneamento, não necessariamente em toda a fatura.'}
+ add('Água e resíduos',wcurrent,wd,wdetail);
+ return items;
+}
+function showResults(){
+ const items=calculate(),current=items.reduce((s,x)=>s+x.current,0),delta=items.reduce((s,x)=>s+x.delta,0),next=current+delta;
+ document.getElementById('monthlyTotal').textContent=eur(delta);document.getElementById('yearTotal').textContent=`${eur(delta*12)} de aumento ao longo de 12 meses, se os valores se mantiverem`;
+ document.getElementById('currentTotal').textContent=eur(current);document.getElementById('newTotal').textContent=eur(next);document.getElementById('annualTotal').textContent=eur(delta*12);
+ document.getElementById('rows').innerHTML=items.map(x=>`<tr><td>${x.name}${x.detail?`<div class="hint">${x.detail}</div>`:''}</td><td>${eur(x.current)}</td><td>${eur(x.delta)}</td></tr>`).join('')||'<tr><td colspan="3">Não foram introduzidas despesas com aumentos calculáveis.</td></tr>';
+ const max=Math.max(1,...items.map(x=>x.delta));document.getElementById('bars').innerHTML=items.filter(x=>x.delta>0).map(x=>`<div class="barrow"><span>${x.name}</span><div class="barbg"><div class="bar" style="width:${x.delta/max*100}%"></div></div><span class="barvalue">${eur(x.delta)}</span></div>`).join('')||'<p class="hint">Não há aumentos calculados com as respostas introduzidas.</p>';
+ document.getElementById('method').innerHTML='<strong>Metodologia</strong><br><br>Conteúdo produzido tendo por base aumentos e previsões anunciados até ao momento. Aplicam-se as taxas ou os acréscimos conhecidos para cada operador/categoria.<br><br>As estimativas de 3% para telecomunicações e as taxas médias dos transportes não garantem o aumento individual. Para água no Porto, a aplicação à fatura total é apenas aproximativa.';
+ document.getElementById('wizard').style.display='none';document.getElementById('results').classList.add('show');
+}
+document.getElementById('nextBtn').addEventListener('click',()=>{if(step<5){step++;renderStep()}else showResults()});
+document.getElementById('backBtn').addEventListener('click',()=>{if(step>0){step--;renderStep()}});
+document.getElementById('editBtn').addEventListener('click',()=>{document.getElementById('results').classList.remove('show');document.getElementById('wizard').style.display='block';step=0;renderStep()});
+document.getElementById('restartBtn').addEventListener('click',()=>location.reload());
+renderStep();
+</script>
+</body></html>
